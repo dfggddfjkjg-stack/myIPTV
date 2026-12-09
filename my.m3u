@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="Georgia" aspect-ratio="16:9", GDS HD Quality
-https://streaming-hls1.televiziebi.org/hls/gds.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Referer=https://www.televizia.org/
+https://streaming-hls1.televiziebi.org/hls/gds.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Referer=https://www.televiziebi.org/
 #EXTINF:-1 group-title="Georgia" aspect-ratio="16:9", Silk Universal HD
 https://streaming-hls2.televizia.org/hls/silk.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Referer=https://www.televizia.org/
 #EXTINF:-1 group-title="Georgia" aspect-ratio="16:9", New Comedy Channel HQ
